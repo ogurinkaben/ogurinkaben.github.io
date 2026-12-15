@@ -68,141 +68,304 @@
     />
     <link rel="manifest" href="favicon/site.webmanifest" />
 
-    <!-- Performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <!-- Google Font -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="assets/fonts/space-grotesk-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
-
-    <!-- Styles -->
+    <script src="app.js"></script>
     <link rel="stylesheet" href="style.css" />
-    <script src="./app.js" defer></script>
   </head>
 
   <body>
-    <main class="container">
-      <!-- Logo -->
-      <header class="header">
+    <span id="new-tab" hidden>Opens in a new tab</span>
+    <div class="container" id="top">
+      <header class="cover">
         <div class="logo">
-          <img
-            src="./assets/img/logo.png"
-            alt="Ogurinka Benjamin"
-            class="logo-img"
-          />
-          <div class="logo-text">
-            <span style="font-size: 12px">Ogurinka "Tammy"</span>
-            <span>Benjamin</span>
-          </div>
+          <img src="assets/img/logo.png" width="52" height="52" alt="" />
+          <!-- <h1>Ogurinka “Tammy” <span>Benjamin</span></h1> -->
         </div>
-        <button
-          id="theme-toggle"
-          class="theme-toggle"
-          aria-label="Toggle theme"
-        >
-          🌙
-        </button>
+
+        <p class="tagline">
+          Software Engineer
+          <span>and AI Tinkerer</span>
+        </p>
+        <img
+          class="desk"
+          src="assets/img/hero.jpg"
+          width="4030"
+          height="2652"
+          alt="Me at my desk, lit by the glow of my laptop and monitor."
+        />
       </header>
 
-      <!-- Bio -->
-      <section class="section">
-        <h2>Bio</h2>
-        <p>
-          Software Engineer, Designer, Indie Hacker and everything in between
-          with 8+ years of experience building scalable web applications.
-          Specialised in modern JavaScript ecosystems, design systems, and
-          performance-focused engineering. I care about clean architecture,
-          maintainable code, and thoughtful product execution.
-        </p>
-      </section>
-      <section class="section">
-        <img src="/assets/img/hero.jpg" class="section-img" alt="" />
-      </section>
+      <div class="header">
+        <nav aria-label="On this page">
+          <a href="#top">#top</a>
+          <a href="#work">#work</a>
+          <a href="#writing">#writing</a>
+          <a href="#contact">#contact</a>
+        </nav>
 
-      <!-- Experience -->
-      <section class="section">
-        <h2>Experience</h2>
-        <p class="muted">
-          Built products and systems with engineering teams across:
-        </p>
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle theme"
+          hidden
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <g class="sun">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"
+              />
+            </g>
+            <path
+              class="moon"
+              d="M20.8 14.5a9 9 0 0 1-11.3-11.3A9 9 0 1 0 20.8 14.5Z"
+            />
+          </svg>
+        </button>
+      </div>
 
-        <div class="list">
-          <span>Funkash Technologies</span>
-          <span>Looped Reality</span>
-          <span>Western Sahara Investments</span>
-          <span>+ more</span>
-        </div>
-      </section>
+      <div class="content">
+        <main>
+          <p class="intro">
+            I’m Tammy. I’ve spent 8+ years building scalable web apps as an
+            engineer, designer and indie hacker. I specialise in modern
+            JavaScript, design systems and performance. I care as much about how
+            a product feels as I do about clean architecture and maintainable
+            code.
+          </p>
 
-      <!-- Volunteer -->
-      <section class="section">
-        <h2>Volunteer</h2>
-        <p class="muted">
-          Engineering leadership and community contributions across:
-        </p>
+          <section id="work">
+            <h2 id="projects">Selected work</h2>
+            <ol class="projects">
+              <li>
+                <a
+                  href="https://loopedreality.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name"
+                    >Looped Reality <small>My company</small></span
+                  >
+                  <span
+                    >We’re an independent team building digital products for
+                    people and businesses across Africa and beyond.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.selectpunters.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name">Select Punters</span>
+                  <span
+                    >A proprietary gaming firm helping players develop the
+                    discipline to compete professionally.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://mynairacapital.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name">Naira Capital</span>
+                  <span
+                    >A Nigerian proprietary trading firm offering funded MT5
+                    accounts, profit sharing and fast payouts.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://flowpense.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name">Flowpense</span>
+                  <span
+                    >Software for finance teams to manage vendors, approve
+                    invoices, track liabilities and make payments.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.kyleads.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name">KyLeads</span>
+                  <span
+                    >Interactive quizzes and popups that help businesses turn
+                    website visitors into leads.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://optraction.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name">Optraction</span>
+                  <span
+                    >A shared workspace where teams plan projects, discuss
+                    tasks, track time and manage invoices and forms.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://nora.ogurinkabenjamin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name"
+                    >Nora <small>Personal project</small></span
+                  >
+                  <span
+                    >A simple way to log everyday expenses and see where your
+                    money goes.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://pebble.ogurinkabenjamin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                >
+                  <span class="project-name"
+                    >Pebble <small>Personal project</small></span
+                  >
+                  <span
+                    >A lightweight task tracker to organise your day and decide
+                    what to tackle next.</span
+                  >
+                </a>
+              </li>
+            </ol>
+          </section>
 
-        <div class="list">
-          <span>Google Developer Student Clubs (DSC) — Lead</span>
-          <span>Microsoft — Campus Ambassador</span>
-          <span>Andela Learning Community — Coach</span>
-          <span>NACOS — Director of Software</span>
-          <span>+ more</span>
-        </div>
-      </section>
-
-      <!-- Testimonials -->
-      <section class="section">
-        <h2>Testimonials</h2>
-        <p class="muted">A few words from people I’ve worked with:</p>
-
-        <div class="testimonials">
-          <div class="testimonial">
+          <section>
+            <h2>Experience</h2>
             <p>
-              “Working with Tammy has been a refreshing change from the usual
-              development experience. Projects often stretch for weeks, but he
-              consistently delivers with speed and precision. I outline the
-              outcome, and he executes without friction. That level of
-              reliability is rare.”
+              I’ve built products and systems with engineering teams at
+              <strong>Funkash Technologies</strong>,
+              <strong>Looped Reality</strong> and
+              <strong>Western Sahara Investments</strong>, among others.
             </p>
-            <span>— Product Lead, Funtech</span>
-          </div>
-        </div>
-      </section>
+          </section>
 
-      <!-- Blog -->
-      <section class="section">
-        <h2>Writing</h2>
-        <p class="muted">
-          Thoughts, notes, and engineering write-ups from DEV Community.
-        </p>
+          <section>
+            <h2>Volunteering</h2>
+            <p>A few ways I’ve contributed to the developer community.</p>
+            <dl class="roles">
+              <dt>Google Developer Student Clubs (DSC)</dt>
+              <dd>Lead</dd>
+              <dt>Microsoft</dt>
+              <dd>Campus Ambassador</dd>
+              <dt>Andela Learning Community</dt>
+              <dd>Coach</dd>
+              <dt>NACOS</dt>
+              <dd>Director of Software</dd>
+            </dl>
+          </section>
 
-        <div id="blog-posts" class="blog-list">
-          <p class="muted">Loading posts...</p>
-        </div>
-      </section>
+          <section>
+            <h2>Testimonials</h2>
+            <figure>
+              <blockquote>
+                “Working with Tammy has been a refreshing change from the usual
+                development experience. Projects often stretch for weeks, but he
+                consistently delivers with speed and precision. I outline the
+                outcome, and he executes without friction. That level of
+                reliability is rare.”
+              </blockquote>
+              <figcaption>— Product Lead, Funtech</figcaption>
+            </figure>
+          </section>
 
-      <!-- Contact -->
-      <section class="section">
-        <h2>Contact</h2>
+          <section id="writing">
+            <h2>Writing</h2>
+            <p>
+              Thoughts, notes and engineering write-ups on
+              <a
+                href="https://dev.to/ogurinkaben"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-describedby="new-tab"
+                >DEV Community</a
+              >.
+            </p>
+            <div id="blog-posts" aria-live="polite"></div>
+          </section>
 
-        <div class="contact">
-          <p><span class="label">Email:</span> hi@ogurinkabenjamin.com</p>
-          <p><span class="label">GitHub:</span> github.com/ogurinkaben</p>
-          <p>
-            <span class="label">LinkedIn:</span> linkedin.com/in/ogurinkaben
-          </p>
-          <p>
-            <span class="label">Producthunt:</span> producthunt.com/@ogurinkaben
-          </p>
-        </div>
-      </section>
+          <section id="contact">
+            <h2>Contact</h2>
+            <dl class="contact">
+              <dt>Email</dt>
+              <dd>
+                <a href="mailto:hi@ogurinkabenjamin.com"
+                  >hi@ogurinkabenjamin.com</a
+                >
+              </dd>
+              <dt>GitHub</dt>
+              <dd>
+                <a
+                  href="https://github.com/ogurinkaben"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                  >github.com/ogurinkaben</a
+                >
+              </dd>
+              <dt>LinkedIn</dt>
+              <dd>
+                <a
+                  href="https://www.linkedin.com/in/ogurinkaben"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                  >linkedin.com/in/ogurinkaben</a
+                >
+              </dd>
+              <dt>Product Hunt</dt>
+              <dd>
+                <a
+                  href="https://www.producthunt.com/@ogurinkaben"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-describedby="new-tab"
+                  >producthunt.com/@ogurinkaben</a
+                >
+              </dd>
+            </dl>
+          </section>
+        </main>
 
-      <footer class="footer">
-        <p>© <span id="year"></span>. Built with 💚 and HTML</p>
-      </footer>
-    </main>
+        <footer class="footer">
+          <p>© <span id="year"></span> Built with 💚 and HTML</p>
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </footer>
+      </div>
+    </div>
   </body>
 </html>
